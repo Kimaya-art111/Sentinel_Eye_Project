@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "440595596445",
+    "project_id": "mysentineleyeproject",
+    "storage_bucket": "mysentineleyeproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440595596445:android:a53a92c92aeffd8b020074",
+        "android_client_info": {
+          "package_name": "com.example.sentinel_eye_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9zFcJwEyOLMUIc7Q7Fo7MFalqJM6ImGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

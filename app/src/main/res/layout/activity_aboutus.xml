@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_sentinel">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardAbout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="22dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#1AFFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="24dp"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <!-- App Logo -->
+                <ImageView
+                    android:layout_width="70dp"
+                    android:layout_height="90dp"
+                    android:src="@drawable/ic_sentinel"
+                    android:contentDescription="app_logo"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- App Name -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sentinel Eye"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"/>
+
+                <!-- Tagline -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Proactive Safety Through AI"
+                    android:textSize="14sp"
+                    android:textColor="#CCFFFFFF"
+                    android:layout_marginBottom="24dp"/>
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="80dp"
+                    android:layout_height="2dp"
+                    android:background="#00E5FF"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- About Description -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sentinel Eye is an intelligent safety monitoring application designed to proactively detect threats and enhance situational awareness using AI-driven insights.\n\nIt focuses on providing a safer environment by helping users and communities identify suspicious activities early and respond effectively."
+                    android:textSize="15sp"
+                    android:textColor="#EEFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Mission -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Our Mission"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Our mission is to create a proactive safety system that reduces response time and supports prevention. We aim to protect individuals by combining modern AI with real-time monitoring and instant alert mechanisms."
+                    android:textSize="14sp"
+                    android:textColor="#DDFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- Vision -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Our Vision"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="We envision a smarter and safer world where technology ensures better protection in public and private spaces. Sentinel Eye aims to become a trusted AI companion for safety and awareness."
+                    android:textSize="14sp"
+                    android:textColor="#DDFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- How it Works -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="How Sentinel Eye Works"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Captures real-time visual input\n• Analyzes patterns using AI detection models\n• Identifies suspicious movements or unsafe behavior\n• Notifies users instantly via smart alerts\n• Generates logs for future monitoring and analysis"
+                    android:textSize="14sp"
+                    android:textColor="#DDFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Key Features -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Key Features"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Real-time AI-based threat detection\n• Smart alert notifications\n• Secure user authentication\n• Minimal and modern UI design\n• Low-latency monitoring\n• Support for emergency response actions"
+                    android:textSize="14sp"
+                    android:textColor="#DDFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Technology -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Technology Stack"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sentinel Eye is built using modern mobile development practices. The core system integrates authentication, local storage, UI design, and AI-ready architecture for future upgrades."
+                    android:textSize="14sp"
+                    android:textColor="#DDFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="18dp"/>
+
+                <!-- Privacy -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Privacy Commitment"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="We prioritize user privacy and data security. Sentinel Eye is designed with secure authentication, controlled access, and safe handling of user information. User trust and safety are our highest priority."
+                    android:textSize="14sp"
+                    android:textColor="#DDFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="22dp"/>
+
+                <!-- App Info -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Version"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="v1.0.0"
+                    android:textSize="14sp"
+                    android:textColor="#CCFFFFFF"
+                    android:layout_marginBottom="14dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Developed By"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sentinel Eye Team"
+                    android:textSize="14sp"
+                    android:textColor="#CCFFFFFF"
+                    android:layout_marginBottom="14dp"/>
+
+                <!-- Contact -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Contact"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#00E5FF"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Email: sentinel.eye.support@gmail.com\nWebsite: www.sentineleye.app"
+                    android:textSize="14sp"
+                    android:textColor="#CCFFFFFF"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginBottom="28dp"/>
+
+                <!-- Footer -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="© 2026 Sentinel Eye"
+                    android:textSize="12sp"
+                    android:textColor="#88FFFFFF"/>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
